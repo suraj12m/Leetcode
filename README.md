@@ -229,6 +229,7 @@
 | [0104-maximum-depth-of-binary-tree](https://github.com/suraj12m/Leetcode/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/suraj12m/Leetcode/tree/master/0114-flatten-binary-tree-to-linked-list) |
 | [0145-binary-tree-postorder-traversal](https://github.com/suraj12m/Leetcode/tree/master/0145-binary-tree-postorder-traversal) |
+| [0226-invert-binary-tree](https://github.com/suraj12m/Leetcode/tree/master/0226-invert-binary-tree) |
 | [0572-subtree-of-another-tree](https://github.com/suraj12m/Leetcode/tree/master/0572-subtree-of-another-tree) |
 ## Depth-First Search
 |  |
@@ -239,6 +240,7 @@
 | [0104-maximum-depth-of-binary-tree](https://github.com/suraj12m/Leetcode/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/suraj12m/Leetcode/tree/master/0114-flatten-binary-tree-to-linked-list) |
 | [0145-binary-tree-postorder-traversal](https://github.com/suraj12m/Leetcode/tree/master/0145-binary-tree-postorder-traversal) |
+| [0226-invert-binary-tree](https://github.com/suraj12m/Leetcode/tree/master/0226-invert-binary-tree) |
 | [0572-subtree-of-another-tree](https://github.com/suraj12m/Leetcode/tree/master/0572-subtree-of-another-tree) |
 ## String Matching
 |  |
@@ -253,6 +255,7 @@
 | [0104-maximum-depth-of-binary-tree](https://github.com/suraj12m/Leetcode/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/suraj12m/Leetcode/tree/master/0114-flatten-binary-tree-to-linked-list) |
 | [0145-binary-tree-postorder-traversal](https://github.com/suraj12m/Leetcode/tree/master/0145-binary-tree-postorder-traversal) |
+| [0226-invert-binary-tree](https://github.com/suraj12m/Leetcode/tree/master/0226-invert-binary-tree) |
 | [0572-subtree-of-another-tree](https://github.com/suraj12m/Leetcode/tree/master/0572-subtree-of-another-tree) |
 ## Hash Function
 |  |
@@ -264,4 +267,5 @@
 | [0100-same-tree](https://github.com/suraj12m/Leetcode/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/suraj12m/Leetcode/tree/master/0101-symmetric-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/suraj12m/Leetcode/tree/master/0104-maximum-depth-of-binary-tree) |
+| [0226-invert-binary-tree](https://github.com/suraj12m/Leetcode/tree/master/0226-invert-binary-tree) |
 <!---LeetCode Topics End-->
